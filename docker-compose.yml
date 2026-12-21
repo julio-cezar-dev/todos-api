@@ -4,7 +4,7 @@ services:
     container_name: todo-postgres
     environment:
       POSTGRES_USER: todo_user
-      POSTGRES_PASSWORD: todo_dev_2026
+      POSTGRES_PASSWORD: TodoDev2026Nova
       POSTGRES_DB: todo_db
     ports:
       - "5434:5432"
